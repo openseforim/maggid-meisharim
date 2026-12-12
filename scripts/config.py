@@ -42,10 +42,10 @@ PARTS = {
         ["p004+2"] + _pages(5, 7)),
 }
 
-ABOUT = """Joseph Karo (1488–1575), the author of the <i>Beit Yosef</i> and the <i>Shulḥan Arukh</i>, wrote down
+ABOUT = """Joseph Karo (1488–1575), the author of the <i><a href="https://www.sefaria.org/Beit_Yosef">Beit Yosef</a></i> and the <i><a href="https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim">Shulḥan Arukh</a></i>, wrote down
 for some decades what a heavenly speaker, his <i>maggid</i>, said to him at night: the Mishnah in person, who
 rebukes him, promises him greatness and a martyr's death, and teaches him secrets of the Torah. The notes are in
-Hebrew and in the Aramaic of the <i>Zohar</i>. They were printed after his death (Lublin 1646 and Venice 1649),
+Hebrew and in the Aramaic of the <i><a href="https://www.sefaria.org/Zohar">Zohar</a></i>. They were printed after his death (Lublin 1646 and Venice 1649),
 and later arranged by the weekly portions. This reader gives the text of the Vilna 1875 print beside a close
 English translation."""
 
@@ -57,8 +57,8 @@ INDEX_BODY = """<h2>The Hebrew text</h2>
 the University of Toronto on <a href="https://archive.org/details/sefermagidmeshar00karouoft">archive.org</a>
 (public domain). In that scan the two sides of every leaf stand in reversed order; the page links here go to the
 right image.</li>
-<li><b>Checked against the scan:</b> every page was read from the scan. The typed text that is online (Sefaria,
-from Torat Emet and Hebrew Wikisource; its edition is not named) served as a draft where it has the passage. It
+<li><b>Checked against the scan:</b> every page was read from the scan. The typed text that is online (<a href="https://www.sefaria.org/Maggid_Meisharim">Sefaria</a>,
+from <a href="http://www.toratemetfreeware.com/online/f_01180.html">Torat Emet</a> and Hebrew Wikisource; its edition is not named) served as a draft where it has the passage. It
 lacks the prefaces and the "Admonitions, corrections and fences", and it differs from the print in many words.
 Spelling and abbreviations here are as printed; a reading that looks wrong is kept and has a ⚠ note.</li>
 <li><b>Rows:</b> one row for each printed paragraph; an item of a numbered list is a row.</li>
@@ -68,7 +68,7 @@ Spelling and abbreviations here are as printed; a reading that looks wrong is ke
 <ul>
 <li><b>English.</b> Close to the Hebrew and the Aramaic, and literal. The verses and the passages of the Talmud and
 the Midrash that the phrases come from are identified in gray brackets, each compared with the text of the verse
-or passage.</li>
+or passage; a reference opens the passage from Sefaria.</li>
 <li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
 </ul>
@@ -97,3 +97,11 @@ WORK = {"schema": 1, "slug": "maggid-meisharim", "order": 29, "kind": "translati
         "cite": "Joseph Karo, *Maggid Meisharim*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
         "url": "https://openseforim.org/maggid-meisharim/", "repo": "https://github.com/openseforim/maggid-meisharim",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
+
+# Parts from 3 on: made by scripts/assemble.py from the work of the unit agents (data/parts.json).
+import json as _json
+from pathlib import Path as _Path
+_pj = _Path(__file__).resolve().parents[1] / "data" / "parts.json"
+if _pj.exists():
+    for _k, _v in _json.loads(_pj.read_text(encoding="utf-8")).items():
+        PARTS[int(_k)] = (_v["title"], _v["subtitle"], _v["stems"])
