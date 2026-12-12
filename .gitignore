@@ -6,3 +6,5 @@ data/work/
 data/sefaria/
 logs/
 __pycache__/
+# blog drafts and their screenshots
+blog/
