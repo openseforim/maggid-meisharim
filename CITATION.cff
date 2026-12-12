@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Joseph Karo, Maggid Meisharim: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The mystical diary of the author of the Shulḥan Arukh: what his heavenly maggid said to him at night, with an English translation. Hebrew and English in aligned rows; Hebrew read from the scan, with the typed text of Sefaria as a draft."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/maggid-meisharim/"
+repository-code: "https://github.com/openseforim/maggid-meisharim"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"

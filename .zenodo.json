@@ -1,0 +1,33 @@
+{
+  "title": "Joseph Karo, Maggid Meisharim: reading edition with English translation",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>The mystical diary of the author of the Shulḥan Arukh: what his heavenly maggid said to him at night, with an English translation.</p><p>Hebrew and English in aligned rows; Hebrew read from the scan, with the typed text of Sefaria as a draft.</p><p>Read online: <a href=\"https://openseforim.org/maggid-meisharim/\">https://openseforim.org/maggid-meisharim/</a></p>",
+  "creators": [
+    {
+      "name": "Brand, Ezra"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Judaica",
+    "Hebrew",
+    "digital humanities",
+    "translation",
+    "digital edition"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://openseforim.org/maggid-meisharim/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://archive.org/details/sefermagidmeshar00karouoft",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ]
+}
