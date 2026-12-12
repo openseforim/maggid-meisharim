@@ -21,7 +21,9 @@ IA = "https://archive.org/details/sefermagidmeshar00karouoft"
 def scan_url(stem):
     """The page in the archive.org viewer (its leaves count from 0)."""
     n = int(stem[1:4])
-    return f"{IA}/page/n{(n + 5 if n % 2 == 0 else n + 3) - 1}/mode/1up"
+    # the item has three image sets, so the reader needs the file name after the item name; without it the
+    # page part of the address is dropped
+    return f"{IA}/sefermagidmeshar00karouoft/page/n{(n + 5 if n % 2 == 0 else n + 3) - 1}/mode/1up"
 
 
 def _pages(a, b):
