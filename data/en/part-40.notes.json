@@ -1,0 +1,46 @@
+{
+ "1": {
+  "he": "[אור ליום] שבת",
+  "note": "The words אור ליום stand in square brackets in the print; only שבת is in large square type. The typed text (Sefaria) opens with the label פרשת נצבים instead."
+ },
+ "2": {
+  "he": "וראו כל הגוים",
+  "note": "The verse (Isa 52:10) reads לעיני כל הגוים וראו כל אפסי ארץ; the text joins the two clauses."
+ },
+ "3": {
+  "he": "חסד נצח מלכות",
+  "note": "Malkhut stands in both lists (priests and Levites), in the print and in the typed text (Sefaria); perhaps an error for Yesod in one of them."
+ },
+ "4": {
+  "he": "א\"ה",
+  "note": "The abbreviation is not resolved (perhaps אי הכי, 'if so', or a short reference to the verse); left as printed."
+ },
+ "5": {
+  "he": "ובזרועך הגדולה",
+  "note": "No verse has this form: Deut 9:29 has ובזרעך הנטויה, Neh 1:10 has ובידך החזקה."
+ },
+ "6": {
+  "he": "ועוד איכא רביעאה וכו'",
+  "note": "The typed text (Sefaria) reads ועוד איכא רביעאה המסורו' והמיני' וכו', 'a fourth: the informers and the heretics, etc.'"
+ },
+ "7": {
+  "he": "קיי' אינון מלאחד'",
+  "note": "Uncertain rendering of the abbreviated words."
+ },
+ "8": {
+  "he": "נשמת.",
+  "note": "The print has נשמת followed by a raised point (cut short); the typed text (Sefaria) reads נשמתין, 'souls'."
+ },
+ "9": {
+  "he": "שופטיכם שוטריכם זקניכם",
+  "note": "Deut 29:9 reads ראשיכם שבטיכם זקניכם ושטריכם; the next entry (R. Solomon's correction) refers to this quotation."
+ },
+ "10": {
+  "he": "הר' שלמה",
+  "note": "Probably R. Solomon Alkabetz, Karo's companion; the print gives only the first name."
+ },
+ "11": {
+  "he": "דהנא חזון הרבתי",
+  "note": "The print reads דהנא; the typed text (Sefaria) reads דאנא, 'for I [have multiplied vision]'. Translated as the verse."
+ }
+}

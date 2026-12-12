@@ -43,7 +43,7 @@ event in a modern term as "automatic speech": the words came out of Karo's own m
 afterwards.
 
 Most entries open with a date and the same greeting: "On the eve of the Sabbath day, the 4th of Shevat. The Lord is
-with you," and then the voice goes on. The year is given only now and then. In the pages published so far the
+with you," and then the voice goes on. The year is given only now and then. In the text the
 years that could be worked out run from 1535/36 to 1571 (the eve of the Day of Atonement of the year 332, in
 Part 25); an older article says that the notes cover about fifty
 years in all.
@@ -110,6 +110,11 @@ called the denials unconvincing. This reader takes the book as Karo's notes, as 
 - The mark ⚠ leads to a note at the end of the page: a word of the print that looks wrong, a date that does not fit,
   a rendering that is not sure.
 - A long paragraph of the print can be read sentence by sentence: choose "Rows: Sentences" in the Display menu.
+- The Vilna print lacks some passages that the typed text online has, and softens others. Three were seen: in
+  the portion Emor the print has "one blessing" where the typed text has "the blessing against the heretics";
+  in Beḥukkotai about 380 words are missing (a visit of Karo to a church, and the rebuke that followed); in
+  Shofetim about 170 words on the king, the priests and the diviners. The first two look like censorship. The
+  reader gives the print as it is, and a ⚠ note at each place says what the typed text has.
 - The names of the *sefirot* (Keter, Ḥokhmah, Binah, Ḥesed, Gevurah, Tiferet, Netsaḥ, Hod, Yesod, Malkhut) are left
   in Hebrew, as are "Shekhinah" and "Matronita".
 

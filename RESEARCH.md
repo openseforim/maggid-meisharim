@@ -105,6 +105,12 @@ of the 1649 volume stand in their places under the heading מהדורא בתרא
   "last recension" = the additions of the Venice volume. The background page says so.
 - The preface of Part 1 is the preface of the Venice volume (Binga's), not a preface of the Vilna printer.
 
+- **The Vilna print is shortened in places** (found in the full reading, 12-Dec-2026). Against the typed text it
+  lacks about 380 words in Beḥukkotai (Karo's visit to a church and the rebuke; Part 28, note on the row of
+  28 Iyyar) and about 170 words in Shofetim (Part 38), and in Emor it reads ברכה אחת where the typed text has
+  ברכת המינין (Part 26). The first and the third look like censorship. So the typed text follows a fuller edition
+  than Vilna 1875, and a comparison with the first prints is needed before these passages can be given.
+
 ## 8. Open questions / not found
 
 1. The year of the Amsterdam edition (1707 or 1708), and a scan of it.

@@ -46,5 +46,9 @@
  "12": {
   "he": "תלת עלין עדום",
   "note": "Read עבות, as in note 15 and as the same sentence has below (ג' עלין עבות)."
+ },
+ "13": {
+  "he": "ברכה אחת ביבנה תקנוה",
+  "note": "The typed text (Sefaria) reads ברכת המינין ביבנה תקנוה (\"the blessing against the heretics they instituted at Yavneh\", as in Berakhot 28b), and it also has two words that the print lacks: ושמה מוכח עלה ברכת המינים (\"and its name, 'the blessing of the heretics', proves it\") and מין (\"that side is a heresy by itself\"). The print probably reflects censorship."
  }
 }

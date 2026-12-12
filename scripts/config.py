@@ -8,7 +8,7 @@ SUBTITLE = ("The Preacher of Righteousness: the night-time words of the heavenly
 EDITION = "Vilna 1875"
 SCAN_NAME = "the scan of the University of Toronto copy (archive.org)"
 NOTES_HEAD = ""
-REST = "The weekly portions from Emor on, and the entries on the Prophets and the Writings (printed pp. 71–104), are in preparation."
+REST = ""
 FN_SEQ = set()
 
 # Page files: data/pages/pNNN.jpg = printed page NNN (p001 title, p003 the publisher's preface, p004-p104 text; odd
@@ -87,7 +87,7 @@ WORK = {"schema": 1, "slug": "maggid-meisharim", "order": 29, "kind": "translati
         "title": "Joseph Karo, *Maggid Meisharim*", "short_title": "*Maggid Meisharim*", "title_he": TITLE_HE,
         "author": "Joseph Karo (1488–1575)",
         "source_lang": "Hebrew and Aramaic",
-        "status_label": "In progress · the preface, the Admonitions, Genesis, Exodus and Leviticus to Emor (pp. 3–70 of 104)",
+        "status_label": "Complete · the whole Vilna 1875 print (pp. 3–104): the preface, the Admonitions, the Torah portions, the Prophets and the Writings",
         "start": "part-01.html", "start_label": "The publisher's preface",
         "summary": "The mystical diary of the author of the Shulḥan Arukh: what his heavenly maggid said to him "
                    "at night, with an English translation.",
