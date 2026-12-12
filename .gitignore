@@ -1,0 +1,8 @@
+# page images, crops and work files of the agents (large or reproducible)
+data/pages/
+data/images/
+data/work/
+# the typed text of Sefaria (a draft only; fetch it again with gcloud, see README)
+data/sefaria/
+logs/
+__pycache__/
