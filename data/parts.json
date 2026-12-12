@@ -119,7 +119,116 @@
   "stems": [
    "p037+5",
    "p038",
-   "p039"
+   "p039",
+   "p040",
+   "p041",
+   "p042-1"
+  ]
+ },
+ "16": {
+  "title": "Yitro",
+  "subtitle": "Exodus 19:3–8 and \"we will do and we will hear\"; Jethro's report as proof that God is one; a rebuke for eating and drinking too much; the altar laws read as three kinds of love; the commandments of the two tablets in pairs",
+  "stems": [
+   "p042+1",
+   "p043-4"
+  ]
+ },
+ "17": {
+  "title": "Mishpatim",
+  "subtitle": "The Hebrew slave read as the soul and the span of a man's life; the seven days of an illness; short entries on food and wine; the angel of Exodus 23; a message that the Turkish king will prevail over Edom",
+  "stems": [
+   "p043+4",
+   "p044",
+   "p045-2"
+  ]
+ },
+ "18": {
+  "title": "Terumah and Tetsavveh",
+  "subtitle": "Who brings the offering; the materials of the Tabernacle and Isaiah 59:20–21 read as the sefirot; the bread and wine of the Torah; the bells and pomegranates of the robe; Elijah after Havdalah; the Sabbath of Zakhor and the garments of the priests",
+  "stems": [
+   "p045+2",
+   "p046-4"
+  ]
+ },
+ "19": {
+  "title": "Ki Tissa",
+  "subtitle": "A call to repentance; \"Hew for yourself\"; the first and the second tablets; the half shekel; the shining face of Moses; rising at midnight; a promise that Karo will raise many disciples and that his books will be printed",
+  "stems": [
+   "p046+4",
+   "p047",
+   "p048-4"
+  ]
+ },
+ "20": {
+  "title": "Vayakhel",
+  "subtitle": "First and last recensions. \"You shall kindle no fire\"; the fasts of Purim and Passover; the name Beit Yosef and limits on cups of wine; the commandments in the time to come; a commentary on the Scroll of Esther; praise from the heavenly academy for Karo's legal reasoning; rulings on immersion; how the ten sefirot come out of Ein Sof",
+  "stems": [
+   "p048+4",
+   "p049",
+   "p050",
+   "p051",
+   "p052",
+   "p053",
+   "p054",
+   "p055-2"
+  ]
+ },
+ "21": {
+  "title": "Vayikra",
+  "subtitle": "The eve of his daughter's wedding, with a promise of the Land of Israel and of martyrdom; the small alef; the degrees of prophecy; a death decree set aside; sacrifice and transmigrated souls; the renewal of ordination",
+  "stems": [
+   "p055+2",
+   "p056",
+   "p057-2"
+  ]
+ },
+ "22": {
+  "title": "Tsav",
+  "subtitle": "Entries of Nisan and of the nights of Passover: Leviticus 6:2–6 read by the sefirot; the Great Sabbath; Hallel; the seder plate and the four cups; a rebuke for wine; the lamb and the hyssop; on ritual slaughter; the seventh night; the faces of the Torah",
+  "stems": [
+   "p057+2",
+   "p058",
+   "p059",
+   "p060",
+   "p061",
+   "p062",
+   "p063-5"
+  ]
+ },
+ "23": {
+  "title": "Shemini",
+  "subtitle": "Why Aaron brought a calf after the golden calf; his anger and the prayer of Moses; why Nadab and Abihu died; the fire from heaven",
+  "stems": [
+   "p063+5",
+   "p064-6"
+  ]
+ },
+ "24": {
+  "title": "Tazria and Metsora",
+  "subtitle": "Isaiah 66:1; the laws of the woman after birth and of leprosy read by the sefirot; transmigration; \"This shall be the law of the leper\" as the Shekhinah; the closing note of the first recension",
+  "stems": [
+   "p064+6",
+   "p065",
+   "p066-4"
+  ]
+ },
+ "25": {
+  "title": "Aḥarei Mot",
+  "subtitle": "Nadab and Abihu return in Phinehas; the Holy of Holies and Malkhut; the first portion of the second volume (Venice 1649)",
+  "stems": [
+   "p066+4",
+   "p067",
+   "p068",
+   "p069-1"
+  ]
+ },
+ "26": {
+  "title": "Emor",
+  "subtitle": "The start of the portion (the rest is in preparation)",
+  "stems": [
+   "p069+1",
+   "p070",
+   "p071"
   ]
  }
 }

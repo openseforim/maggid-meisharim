@@ -1,0 +1,78 @@
+{
+ "1": {
+  "he": "דהא בד נמי סליק לתמניא",
+  "note": "The numerical value of בד is 6 (ב 2, ד 4), not eight; the text is kept as printed."
+ },
+ "2": {
+  "he": "והרים את הדשן אל מחוץ למחנה וכו'",
+  "note": "The print joins the start of Lev 6:3 to the end of Lev 6:4. The typed text (Sefaria) reads והרים את הדשן וכו' והוציא את הדשן אל מחוץ למחנה."
+ },
+ "3": {
+  "he": "דכמה רזין איכא בההוא ספרא",
+  "note": "The rabbinic source of this saying about Chronicles was not found in the texts on disk; not checked."
+ },
+ "4": {
+  "he": "דלא יבא בה טמא",
+  "note": "The typed text (Sefaria) reads דלא יבא בה [ערל] אחר וטמא."
+ },
+ "5": {
+  "he": "על עשר ספירת הבנין",
+  "note": "The print (and the typed text) reads עשר (ten); the sefirot of the building are elsewhere seven (next paragraph: שבע ספירות הבנין)."
+ },
+ "6": {
+  "he": "שלום לך רב",
+  "note": "Uncertain rendering; רב may be an address (\"master\") or an adjective (\"great peace\"). The typed text (Sefaria) reads שלום רב לך."
+ },
+ "7": {
+  "he": "יעקב דחילי ומשה ברירי ומשה בחירי וירוחם טמירי",
+  "note": "Epithets of halakhic authorities, rendered literally. Probably R. Jacob b. Asher (the Tur) and Maimonides, whose words Karo explains in *Beit Yosef* and *Kesef Mishneh*, and Rabbenu Jeroham; below, R. Asher (the Rosh) and probably R. Samson of Sens. Not settled."
+ },
+ "8": {
+  "he": "(חסר)",
+  "note": "The print marks two gaps (\"missing\") here; the typed text (Sefaria) has the same marks."
+ },
+ "9": {
+  "he": "ומרגניתא דבי רב",
+  "note": "Taken as the title of a work; not identified."
+ },
+ "10": {
+  "he": "מנו עשרה יומין",
+  "note": "The typed text (Sefaria) reads מנו שמונה יומין (they counted eight days)."
+ },
+ "11": {
+  "he": "מטהר מסאבא",
+  "note": "The typed text (Sefaria) reads מיזהר מסאב'."
+ },
+ "12": {
+  "he": "(וגרים) [ונכיס]",
+  "note": "The print gives a correction: the round brackets hold the rejected reading, the square brackets the corrected one, which is rendered."
+ },
+ "13": {
+  "he": "שחוסים",
+  "note": "Word not understood; left untranslated. The typed text has the same word."
+ },
+ "14": {
+  "he": "אכשר ר\"ל",
+  "note": "ר\"ל taken as \"that is to say\" (רוצה לומר); it could also be read as Resh Lakish. Uncertain."
+ },
+ "15": {
+  "he": "(חסר)",
+  "note": "The print marks a gap (\"missing\") after the colon; the typed text (Sefaria) puts the mark at the head of the next paragraph."
+ },
+ "16": {
+  "he": "חד מן שמשוי",
+  "note": "Uncertain rendering: שמשוי is read as 'its rays' (literally perhaps 'its suns')."
+ },
+ "17": {
+  "he": "ברכה אחת ביבנה תיקנוה",
+  "note": "The Talmud (Berakhot 28b) reads ברכת המינים ביבנה תקנוה. The typed text (Sefaria) reads ברכת המינים ביבנה תיקנוה and adds ושמא מוכח עלה דאיהו ברכת המינים, which the print does not have."
+ },
+ "18": {
+  "he": "כל מה דאת עביד יאות הוא מיניה",
+  "note": "Uncertain rendering of מיניה (perhaps 'concerning it')."
+ },
+ "19": {
+  "he": "עשרה חמרים ... עשרה חמרים",
+  "note": "A word play: חמרים is read first as 'heaps' (cf. Exod 8:10, חמרם חמרם) and then as 'donkeys'. The print has חמרים both times; the typed text (Sefaria) reads המרים the second time."
+ }
+}

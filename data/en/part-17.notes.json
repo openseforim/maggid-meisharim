@@ -1,0 +1,30 @@
+{
+ "1": {
+  "he": "(חסר)",
+  "note": "The print marks a gap (\"missing\") after the colon; the typed text (Sefaria) puts the same mark at the start of the next paragraph."
+ },
+ "2": {
+  "he": "כ\"ב לשבט",
+  "note": "The print gives the 22nd of Shevat, the same date as the entry that opens the portion; the typed text (Sefaria) reads כ\"ט (the 29th)."
+ },
+ "3": {
+  "he": "ויחזו את האלהים דאינון מידת הדין",
+  "note": "The typed text (Sefaria) adds after the verse words: ויאכלו וישתו כלומר דאף על גב דחזו את האלהים (and they ate and drank; that is to say, although they beheld God). The print does not have them."
+ },
+ "4": {
+  "he": "שאסור לאדם לטעום כלום עד שיתפלל",
+  "note": "The source of this saying in this wording was not found in the Bavli on disk (cf. Berakhot 10b, 14a); not checked."
+ },
+ "5": {
+  "he": "ע\"ה",
+  "note": "The last letter is not clear in the print (it looks like ק); read ע\"ה, as in the typed text (Sefaria)."
+ },
+ "6": {
+  "he": "גם את הדבר / אשר דברת",
+  "note": "The print omits הזה (this) of the verse at the page change (p. 44 ends גם את הדבר, p. 45 begins אשר); the typed text (Sefaria) and Exod 33:17 have it. Rendered by the verse."
+ },
+ "7": {
+  "he": "יודע תדע",
+  "note": "So the print; the typed text (Sefaria) reads ידוע תדע (know surely), which is rendered."
+ }
+}
