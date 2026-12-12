@@ -1,0 +1,50 @@
+{
+ "1": {
+  "he": "ברזא ואת אמרת קדוש ה'",
+  "note": "The phrase is not a verse and was not found in the corpora on disk; not checked."
+ },
+ "2": {
+  "he": "דהא לית רעות בו",
+  "note": "The typed text (Sefaria) reads לית רעותי (there is no wish of mine). Uncertain rendering."
+ },
+ "3": {
+  "he": "תשמודעו",
+  "note": "An unusual form; taken as 'you shall know'."
+ },
+ "4": {
+  "he": "ראות סניך",
+  "note": "The print reads סניך; read פניך (your face), as in the next line."
+ },
+ "5": {
+  "he": "בגוונא דכנפיים ישתעבדון",
+  "note": "So the print and the typed text: כנפיים (wings). Perhaps the outer forces are meant; uncertain."
+ },
+ "6": {
+  "he": "לא הפריד מחשבותיך",
+  "note": "The print reads הפריד; read תפריד (do not separate), as in the typed text (Sefaria)."
+ },
+ "7": {
+  "he": "דמאי דכתיב ועד בכור השבי",
+  "note": "The typed text (Sefaria) reads ועד בכור השפחה ומאי דקאמר ועד בכור השבי (\"even to the firstborn of the maidservant\" [Exod 11:5], and what it says \"even to the firstborn of the captive\"). The print has lost these words, so 'here ... maidservant' has no antecedent."
+ },
+ "8": {
+  "he": "דאתא וסימנא",
+  "note": "So the print; the syntax is unclear. Perhaps: that He came [in person], and the sign was needed because of the angels."
+ },
+ "9": {
+  "he": "והו סימנא",
+  "note": "The print reads והו; read ותו (and further), as in the typed text (Sefaria)."
+ },
+ "10": {
+  "he": "והיה הדם הזה לכם לאות",
+  "note": "The verse (Exod 12:13) has no הזה (this)."
+ },
+ "11": {
+  "he": "ח' רמיז לשבע ספירות",
+  "note": "The print reads ח'; read ז' (zayin), the letter of אזב, as in the typed text (Sefaria)."
+ },
+ "12": {
+  "he": "וראיתי את הדם על המשקוף וכו' ופסחתי עליכם",
+  "note": "A mixture of Exod 12:23 (וראה את הדם על המשקוף ... ופסח) and Exod 12:13 (וראיתי את הדם ופסחתי עלכם)."
+ }
+}

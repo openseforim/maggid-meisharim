@@ -1,0 +1,90 @@
+{
+ "1": {
+  "he": "כ\"ז לחשון",
+  "note": "The second letter of the day is not quite clear in the print (ז or ו); read ז (27th), as in the typed text (Sefaria)."
+ },
+ "2": {
+  "he": "מתנית מתגייתא",
+  "note": "So the print (the typed text has the same); the words seem corrupt (perhaps for מתניתא, מתנייתא). The rendering is uncertain."
+ },
+ "3": {
+  "he": "שלמה ידידי בספרא נעלמת דקאמר ההוא חכימא ש\"ט שמיה",
+  "note": "'Solomon my beloved' is probably Solomon Alkabets. The book נעלמת and the sage ש\"ט are not identified; the rendering is uncertain."
+ },
+ "4": {
+  "he": "ברוחא חיונא",
+  "note": "The print reads חיונא; the typed text (Sefaria) reads היונא. Rendered 'vital spirit'; uncertain."
+ },
+ "5": {
+  "he": "עדות אמתא דר' דלא חזי מיומי קרי מעולם",
+  "note": "The story is not found in the Bavli or the Midrash on disk; not checked. 'Rabbi' (ר') may be Rabbi Judah the Prince, whose maidservant the Bavli often mentions."
+ },
+ "6": {
+  "he": "עובד' דר' יהושע שפדה אותה ריבה",
+  "note": "The story is not found in the texts on disk; not checked."
+ },
+ "7": {
+  "he": "עליהם לא ולמד",
+  "note": "The print reads לא; read צא (go), as in the typed text (Sefaria)."
+ },
+ "8": {
+  "he": "על קדוש שמי",
+  "note": "The print reads קדוש; read קדושת (sanctification), as in the typed text (Sefaria)."
+ },
+ "9": {
+  "he": "וחלב רמיז",
+  "note": "The first letter of רמיז is blotted in the print."
+ },
+ "10": {
+  "he": "ואיהו קרום לעילא",
+  "note": "The typed text (Sefaria) reads קיום (existence) for the print's קרום (membrane)."
+ },
+ "11": {
+  "he": "יונה קדישא",
+  "note": "Perhaps R. Jonah (Gerondi), or another sage called Jonah; not identified."
+ },
+ "12": {
+  "he": "ונפש בלא חיים",
+  "note": "The print reads חיים; read חיה (living), as in the typed text (Sefaria) and as the argument needs."
+ },
+ "13": {
+  "he": "ויגוע ויאסף אל עמיו",
+  "note": "The print has no וימת here, though the next words explain 'and he died'; the typed text (Sefaria) reads ויגוע וימת ויאסף אל עמיו, as in Gen 25:8."
+ },
+ "14": {
+  "he": "ולא (חסר)",
+  "note": "The print marks a gap here with (חסר), 'missing'; so also the typed text (Sefaria)."
+ },
+ "15": {
+  "he": "על קדושת שמים",
+  "note": "The print reads שמים (Heaven); the typed text (Sefaria) reads שמיה (His name)."
+ },
+ "16": {
+  "he": "לאחזא",
+  "note": "In the print the middle letters of this word are broken; read לאחזא, as in the typed text (Sefaria)."
+ },
+ "17": {
+  "he": "שנינו בטימי אחד",
+  "note": "So the print (and the typed text); the words seem corrupt, perhaps for שרגא בטיהרא ('a lamp at noon'), the moon's next objection in Hullin 60b. The rendering is uncertain."
+ },
+ "18": {
+  "he": "(חסר)",
+  "note": "The print marks a gap (\"missing\") here; the typed text (Sefaria) has the same mark."
+ },
+ "19": {
+  "he": "ויתירא",
+  "note": "The typed text (Sefaria) reads ויחודא (and union)."
+ },
+ "20": {
+  "he": "וא\"ה",
+  "note": "The print reads וא\"ה; the typed text (Sefaria) has וה\"א (and the he), which is rendered."
+ },
+ "21": {
+  "he": "ב'",
+  "note": "The print reads ב' (two); the typed text (Sefaria) has בה (in it), which is rendered."
+ },
+ "22": {
+  "he": "אשרי מי שראה פניו בחלום",
+  "note": "The source of this saying was not found in the texts on disk (Bavli, Midrash, Kabbalah); not checked."
+ }
+}

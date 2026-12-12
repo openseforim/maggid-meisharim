@@ -56,6 +56,12 @@ body in Rashi script, headings and first words in square type.
      square word in the middle of a line, after a colon (`השמר`, `יפה`, `ודע`), also starts a new row. An item of a
      numbered list (`א`, `ב`, `ג` …) is a row. The lines inside a row need not be the printed lines: write a row as
      a few long lines or as one line.
+   - A row ends only where the next row or a heading starts. A colon in the middle of a line, with no large square
+     word after it, does **not** end the row: the text after it (a `(חסר)` note, a closing remark in brackets, a
+     colophon) belongs to the same row, to the last colon before the next row or heading. A year or a date in
+     large square type before `אור` (`שנת הרצו אור ליום …`) is the start of the row, not a heading. A portion name
+     in large square type at the start of a line (`פרשת וירא אור ליום …`) is a `#` heading line, and the row starts
+     after it.
    - A row can run over a page end: then the page file ends in the middle of the row and the next page file goes
      on (no empty line at the page end). When the page ends with the end of a paragraph, the file ends with one
      empty line. The catchword under the last line is not text.

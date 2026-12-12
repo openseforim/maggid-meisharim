@@ -1,0 +1,50 @@
+{
+ "1": {
+  "he": "(חסר)",
+  "note": "The print marks a gap here with (חסר), \"missing\"; the typed text (Sefaria) has the same mark. The sentence does not join across the gap."
+ },
+ "2": {
+  "he": "רוח חיונא",
+  "note": "The typed text (Sefaria) reads רוח היונאה."
+ },
+ "3": {
+  "he": "ואת אמרת קדוש ישראל נאצו",
+  "note": "Uncertain rendering. The verse Isa 1:4 reads נאצו את קדוש ישראל, \"they have despised the Holy One of Israel\"; the form here is not a verse that was found on disk, and the hint is not clear."
+ },
+ "4": {
+  "he": "וכיון דתפארת מיחד במלכות מיד",
+  "note": "The sentence breaks off here; the print has no colon, and the next paragraph begins on a new line. The typed text (Sefaria) also ends here."
+ },
+ "5": {
+  "he": "להשתראה",
+  "note": "The print reads להשתראה here and לאשתראה in the next sentence; read לאשתארה, \"to remain\", as in the typed text (Sefaria)."
+ },
+ "6": {
+  "he": "לא מסתייעא דמחזיק",
+  "note": "Uncertain rendering; literally \"it is not sufficed that he strengthens\"."
+ },
+ "7": {
+  "he": "בכנעני ובלוט ובעפרון",
+  "note": "Ephron took four hundred shekels for the field (Gen 23:15); how the number is hinted in the Canaanite and in Lot is not said."
+ },
+ "8": {
+  "he": "בא נחש ורכב על גמל",
+  "note": "A saying of the serpent as a camel-like creature that Samael rode, known from *Pirkei de-Rabbi Eliezer* 13; not checked against the text on disk."
+ },
+ "9": {
+  "he": "בכנענים",
+  "note": "The typed text (Sefaria) reads בעממיא, \"on the nations\"."
+ },
+ "10": {
+  "he": "ראייה דאיהו עומק אחרית",
+  "note": "Uncertain rendering; the link of \"seeing\" with *ad attah* (\"until now\") is not explained in the text."
+ },
+ "11": {
+  "he": "כמו אם לא על פניך יברכך",
+  "note": "In Job 1:11 \"bless\" stands for \"curse\"; how the verse is meant here is not clear."
+ },
+ "12": {
+  "he": "דלא יקטרג עליהו דאיהו תפארת",
+  "note": "עליהו is unclear (\"on them\" or \"on him\"); the rendering is uncertain."
+ }
+}

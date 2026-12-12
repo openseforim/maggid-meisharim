@@ -8,7 +8,7 @@ SUBTITLE = ("The Preacher of Righteousness: the night-time words of the heavenly
 EDITION = "Vilna 1875"
 SCAN_NAME = "the scan of the University of Toronto copy (archive.org)"
 NOTES_HEAD = ""
-REST = "The weekly portions from Bereshit on (printed pp. 7–104) are in preparation."
+REST = "The weekly portions from Beshallaḥ on, and the entries on the Prophets and the Writings (printed pp. 39–104), are in preparation."
 FN_SEQ = set()
 
 # Page files: data/pages/pNNN.jpg = printed page NNN (p001 title, p003 the publisher's preface, p004-p104 text; odd
@@ -39,7 +39,7 @@ PARTS = {
         "and three long entries: the promise that Karo will be burned for the sanctification of the Name, the "
         "rebuke \"as a father to a son\" after he overslept, and the teaching of \"his mother\" on eating, the "
         "Sabbath, fasting and transmigration",
-        ["p004+2"] + _pages(5, 7)),
+        ["p004+2"] + _pages(5, 6) + ["p007-3"]),
 }
 
 ABOUT = """Joseph Karo (1488–1575), the author of the <i><a href="https://www.sefaria.org/Beit_Yosef">Beit Yosef</a></i> and the <i><a href="https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim">Shulḥan Arukh</a></i>, wrote down
@@ -85,7 +85,7 @@ WORK = {"schema": 1, "slug": "maggid-meisharim", "order": 29, "kind": "translati
         "title": "Joseph Karo, *Maggid Meisharim*", "short_title": "*Maggid Meisharim*", "title_he": TITLE_HE,
         "author": "Joseph Karo (1488–1575)",
         "source_lang": "Hebrew and Aramaic",
-        "status_label": "In progress · the preface and the Admonitions (pp. 3–7 of 104)",
+        "status_label": "In progress · the preface, the Admonitions, Genesis and Exodus to Beshallaḥ (pp. 3–38 of 104)",
         "start": "part-01.html", "start_label": "The publisher's preface",
         "summary": "The mystical diary of the author of the Shulḥan Arukh: what his heavenly maggid said to him "
                    "at night, with an English translation.",
