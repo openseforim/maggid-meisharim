@@ -1,11 +1,15 @@
 # Joseph Karo, *Maggid Meisharim* (`מגיד משרים`)
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 Hebrew and Aramaic text with an English translation of the mystical diary of Joseph Karo (1488–1575): what his
 heavenly *maggid* said to him at night. Base text: the print of Vilna 1875.
 
-Reader: <https://openseforim.org/maggid-meisharim/>
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/maggid-meisharim](https://openseforim.org/maggid-meisharim/)**
+
+- **Status:** Complete · the whole Vilna 1875 print (pp. 3–104): the preface, the Admonitions, the Torah portions, the Prophets and the Writings
+- **Cite:** Joseph Karo, *Maggid Meisharim*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/maggid-meisharim/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/maggid-meisharim/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -37,3 +41,7 @@ Reader: <https://openseforim.org/maggid-meisharim/>
 ## Licence
 
 Texts and translation: [CC BY-SA 4.0](LICENSE).
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
