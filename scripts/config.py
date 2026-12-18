@@ -51,6 +51,14 @@ Hebrew and in the Aramaic of the <i><a href="https://www.sefaria.org/Zohar">Zoha
 and later arranged by the weekly portions. This reader gives the text of the Vilna 1875 print beside a close
 English translation."""
 
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). One row is one heading or one passage. The print sets a whole chapter as
+one paragraph; the rows here end at a colon of the print (its strong stop), chosen by the editor. Boxes marked "p. N"
+in the Hebrew show where a printed page begins; they link to {scan_name}, and the <b>Scan</b> button at the top shows
+the page beside the text. References in <span class="ref">[gray brackets]</span> are the translator's; the author's own
+square brackets are given as parentheses in the English. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering or reading. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed."""
+
 BACKGROUND_BLURB = ""
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
