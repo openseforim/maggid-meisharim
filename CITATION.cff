@@ -9,10 +9,21 @@ abstract: "The mystical diary of the author of the Shulḥan Arukh: what his hea
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/maggid-meisharim/"
 repository-code: "https://github.com/openseforim/maggid-meisharim"
+languages:
+  - eng
+  - heb
+  - arc
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Joseph Karo"
+  - "Kabbalah"
+  - "maggid"
+  - "mystical diary"
+  - "Safed"
+  - "16th century"
+  - "Aramaic"
 doi: "10.5281/zenodo.25419233"
