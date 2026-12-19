@@ -105,7 +105,7 @@ WORK = {"schema": 1, "slug": "maggid-meisharim", "order": 29, "kind": "translati
         "method": "Hebrew and English in aligned rows; Hebrew read from the scan, with the typed text of Sefaria "
                   "as a draft.",
         "cite": "Joseph Karo, *Maggid Meisharim*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/maggid-meisharim/", "repo": "https://github.com/openseforim/maggid-meisharim",
+        "url": "https://openseforim.org/maggid-meisharim/", "repo": "https://github.com/openseforim/maggid-meisharim", "doi": "10.5281/zenodo.25419233",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts from 3 on: made by scripts/assemble.py from the work of the unit agents (data/parts.json).
